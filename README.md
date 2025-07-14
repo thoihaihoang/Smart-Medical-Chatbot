@@ -45,7 +45,7 @@ Determines the route of conversation:
 ### 1️⃣ Clone the Repo
 
 ```bash
-git clone https://github.com/aimaster-dev/medical-ai-assistant
+git clone https://github.com/co-dev0909/medical-ai-assistant
 cd medical-ai-assistant
 ```
 
